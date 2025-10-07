@@ -1,0 +1,102 @@
+/* General Styles */
+body{
+    background-image: url(https://wallpapers-clan.com/wp-content/uploads/2024/10/dragon-ball-super-goku-blue-hair-epic-desktop-wallpaper-preview.jpg);
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+}
+
+h2{
+    text-align: center;
+    font-size: 2.5rem; /* responsive font size */
+    background-color: black;
+    color: azure;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+input{
+    display: block;
+    margin: 10px auto;
+    width: 80%; /* responsive width */
+    max-width: 400px;
+    height: 2.2rem;
+    font-size: 1rem;
+    background-color: black;
+    color: gold;
+    border-radius: 8px;
+    box-shadow: 3px 3px black;
+    padding: 0 10px;
+}
+
+button{
+    display: block;
+    margin: 10px auto;
+    width: 30%; /* responsive width */
+    max-width: 120px;
+    height: 40px;
+    font-size: 1rem;
+    font-style: italic;
+    background-color: brown;
+    border-radius: 10px;
+    box-shadow: 3px 3px black;
+    cursor: pointer;
+}
+
+h3{
+    text-align: center;
+    font-size: 2rem;
+    margin: 20px auto;
+}
+
+h3 > span{
+    display: inline-block;
+    margin: 0 5px;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Tablets */
+@media (max-width: 768px){
+    h2{
+        font-size: 2rem;
+    }
+
+    input{
+        width: 90%;
+    }
+
+    button{
+        width: 40%;
+    }
+
+    h3{
+        font-size: 1.5rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px){
+    h2{
+        font-size: 1.5rem;
+    }
+
+    input{
+        width: 95%;
+        height: 2rem;
+        font-size: 0.9rem;
+    }
+
+    button{
+        width: 50%;
+        height: 35px;
+        font-size: 0.9rem;
+    }
+
+    h3{
+        font-size: 1.2rem;
+    }
+}
